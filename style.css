@@ -1,0 +1,600 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    width: 1500px;
+    height: 7400px;
+}
+header{
+    width: 1500px;
+    height: 920px;
+}
+.bg{
+    width: 1500px;
+    height: 800px;
+    background-image: url(header.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 1px solid black;
+}
+.icon{
+    width: 300px;
+    height: 50px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    margin-left:200px ;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.text{
+    width: 530px;
+    height: 300px;
+    margin: 200px 0px 0px 200px;
+
+}
+.text > h2{
+    font-size: 30px;
+    font-family: sans-serif;
+    color: white;
+    margin: 0px;
+
+}
+.text >h1{
+    font-size: 100px;
+    font-family: sans-serif;
+    font-weight: 1000;
+    color: rgb(188, 170, 170);
+    margin: 0px;
+}
+.text >P{
+    font-size: 20px;
+    font-family: sans-serif;
+    color: white;
+    font-weight: bold;
+}
+.con{
+    padding-right: 10px;
+    padding-top: 20px;
+}
+.botton{
+    width: 200px;
+    height: 50px;
+    border-radius: 100px;
+    background-color: rgba(208, 7, 41, 0.899);
+    border: 1px solid black;
+    cursor: pointer;
+    margin-left: 230px;
+}
+.botton >p{
+    font-family: sans-serif;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+.botton:hover{
+    box-shadow: 2px 2px 2px 2px wheat;
+
+}
+.img >img{
+    border: 10px solid white;
+    border-radius: 150px;
+    margin: 150px 0px 0px 630px;
+    position: absolute;
+}
+.page{
+    width: 1500px;
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 2px 2px rgb(230, 211, 211);
+}
+span{
+    width: 400px;
+    height: 40px;
+    display: flex;
+    margin: 40px 200px 0px 200px;
+    justify-content: space-between;
+}
+a{
+    font-size: 18px;
+    font-family: sans-serif; 
+    cursor: pointer;
+    font-weight: bold;
+}
+a:hover{
+    text-decoration: underline;
+    color: rgb(195, 15, 75);
+}
+main{
+    width: 1500px;
+    height: 6400px;
+}
+.main{
+    width: 1500px; 
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.one,.two,.three{
+    width: 500px;
+    height: 500px;
+    border: 1px solid rgb(234, 227, 227);
+    padding-left: 30px;
+}
+.one,.two,.three>h1{
+    font-family: sans-serif;
+}
+.three>h6{
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-bottom: 5px;
+}
+.one>h6{
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+
+.button{
+    width: 200px;
+    height: 50px;
+    border: 1px solid rgb(209, 15, 80);
+    cursor: pointer;
+    text-align: center;
+    border-radius: 5px;
+}
+.button >p{
+    color: rgb(160, 21, 67);
+    font-family: sans-serif;
+}
+.p{
+    display: flex;
+}
+.main1{
+    width: 1500px;
+    height: 1000px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.main3{
+    width: 350px;
+    height: 800px;
+    border: 1px solid rgb(234, 227, 227);
+    padding-left: 20px;
+    
+}
+.h1 >h1{
+    font-family: sans-serif;
+    color: rgb(175, 16, 69);
+    margin-left: 150px;
+
+}
+.main3>h6{
+    font-size: 25px;
+    font-family: sans-serif;
+    color: rgb(175, 16, 69);
+    margin: 0px;
+}
+.main4{
+    width: 350px;
+    height: 450px;
+    border: 1px solid rgb(234, 227, 227);
+    padding-left: 20px;
+}
+.five{
+    margin-top: 50px;
+    width: 350px ;
+    height: 250px;
+    border: 1px solid rgb(234, 227, 227);
+}
+.six{
+    width: 1500px;
+    height: 200px;
+    border: 1px solid black;
+    background-color: rgb(8, 8, 32);
+}
+.six1{
+    width: 1000px;
+    height: 100px;
+    display: flex;
+    margin: 20px 0px 0px 250px;
+    justify-content: space-between;
+    border: 1px solid black;
+}
+.reding{
+    width: 150px;
+    height: 120px;
+    border-left: 1px solid white;
+}
+.reding>h1{
+    font-size: 40px;
+    font-weight: 1000;
+    font-family: sans-serif;
+    color: rgb(195, 15, 75);
+    margin: 0px;
+}
+p{
+    font-family: sans-serif;
+    color: gray;
+}
+.con1{
+    color: white;
+}
+.flex{
+    display: flex;
+    margin-top: 20px;
+}
+.gol{
+    width: 1500px;
+    height: 120px;
+    display: flex;
+    margin-left: 100px;
+}
+.gol>h1{
+    font-size: 45px;
+    font-family: sans-serif;
+    color: palevioletred;
+    font-weight: bold;
+}
+.gol>h2{
+    font-size: 45px;
+    font-family: sans-serif;
+    font-weight: bold;
+    
+}
+.tah{
+    width: 1500px;
+    height: 660px;
+}
+.icon1{
+    width: 300px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.con2,.icon1{
+    color: rgb(176, 15, 69);
+    cursor: pointer;
+}
+.pom,.font{
+    width: 1000px;
+    margin-left: 230px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0px;
+}
+.the{
+    display: flex;
+}
+.con{
+    color: rgb(164, 19, 67);
+    cursor: pointer;
+}
+.nine{
+    width: 300px;
+    height: 350px;
+}
+h1{
+    font-family: sans-serif;
+}
+p{
+    font-family: sans-serif;
+    color: grey;
+}
+.packs{
+    width: 1500px;
+    height: 120px;
+    display: flex;
+    margin-left: 250px;
+    margin-top: 30px;
+}
+.packs>h1{
+    font-size: 45px;
+    font-family: sans-serif;
+    color: rgb(184, 20, 74);
+}
+.packs>h2{
+    font-size: 45px;
+    font-family: sans-serif;
+}
+.free1{
+    width: 900px;
+    height: 500px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 250px;
+}
+.free{
+    width: 200px;
+    height: 360px;
+    margin-top: 40px;
+    border: 1px solid rgb(194, 184, 184);
+    text-align: center;
+}
+.free2{
+    width: 200px;
+    height: 400px;
+    border: 1px solid rgb(194, 184, 184);
+    text-align: center;
+    padding-top: 40px;
+}
+.ho{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bolder;
+}
+.botton1{
+    width: 120px;
+    height: 30px;
+    border-radius: 100px;
+    background-color: rgb(188, 17, 74);
+    margin: 40px 0px 0px 40px;
+    cursor: pointer;
+}
+.botton1>p{
+    font-family: sans-serif;
+    color: white;
+    font-weight: bold;
+}
+.botton1:hover{
+    background-color: brown;
+}
+.available{
+    width: 1500px;
+    height: 200px;
+    background-color: rgb(4, 4, 23);
+    text-align: center;
+    padding-top: 20px;
+}
+.available>h1{
+    font-size: 45px;
+    font-family: sans-serif;
+    color: white;
+}
+.hire{
+    width: 120px;
+    height: 30px;
+    background-color: rgb(188, 17, 74);
+    margin-left: 700px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.hire>p{
+    color: black;
+}
+.hire:hover{
+    background-color: brown;
+}
+.port{
+    width: 1500px;
+    height: 120px;
+    padding: 40px 0px 0px 250px;
+    display: flex;
+}
+.port>h1{
+    color: rgb(155, 12, 60);
+    font-family: sans-serif;
+    font-size: 40px;
+}
+.port>h2{
+    font-size: 40px;
+    font-family: sans-serif;
+}
+.new{
+    width: 500px;
+    height: 50px;
+    border-bottom: 1px solid rgb(120, 110, 110);
+    display: flex;
+    justify-content: space-between;
+    margin-left: 500px;
+}
+.new>p{
+    cursor: pointer;
+    font-family: sans-serif;
+    color: black;
+}
+.new>p:hover{
+    background-color: rgb(121, 16, 43);
+    color: white;
+}
+.imf{
+    width: 1200px;
+    height: 800px;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0px 0px 150px; 
+}
+.imag{
+    width: 380px;
+    height: 523px;
+    background-image: url(web-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image{
+    width: 380px;
+    height: 250px;
+    background-image: url(branding-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imag1{
+    width: 380px;
+    height: 250px;
+    background-image: url(web-2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image2{
+    width: 380px;
+    height: 250px;
+    background-image: url(advertising-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imag3{
+    width: 380px;
+    height: 250px;
+    background-image: url(branding-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.wede{
+    width: 120px;
+    height: 30px;
+    background-color: rgb(233, 11, 85);
+    margin-left: 1390px;
+    position: absolute;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+}
+.imag4{
+    width: 380px;
+    height: 250px;
+    background-image: url(advertising-2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image5{
+    width: 380px;
+    height: 250px;
+    background-image: url(web-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imag6{
+    width: 380px;
+    height: 250px;
+    background-image: url(advertising-4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.lest{
+    width: 1500px;
+    height: 200px;
+    padding-top: 50px;
+    display: flex;
+    padding-left: 200px;
+}
+.lest>h1{
+    font-size: 40px;
+    font-family:sans-serif;
+}
+.lest>h2{
+    font-family: sans-serif;
+    color: rgb(144, 19, 61);
+    font-size: 40px;
+}
+.elit{
+    width: 1200px;
+    height: 1110px;
+    margin-left: 150px;
+}
+.igm{
+    width: 1200px;
+    height: 350px;
+    border: 1px solid gray;
+    display: flex;
+    justify-content: space-between;
+}
+.lig{
+    padding-left: 20px;
+}
+.more{
+    width: 100px;
+}
+.more>p{
+    font-family: sans-serif;
+    color: rgb(192, 31, 85);
+    cursor: pointer;
+
+}
+.more>p:hover{
+    font-size: 10px;
+}
+.maps{
+    width: 1500px;
+    height: 700px;
+    margin-top: 50px;
+
+}
+footer{
+    width: 1500px;
+    height: 100px;
+    background-color: rgb(20, 8, 70);
+}
+.footer{
+    display: flex;
+    padding: 30px 0px 0px 300px ;
+}
+.footer>p{
+    font-family: sans-serif;
+    color: white;
+    
+}
+.form{
+    width: 700px;
+    height: 500px;
+    position: absolute;
+    margin: 60px 0px 0px 200px;
+    background-color: white;
+    padding: 0px 0px 0px 20px;
+    border-radius: 5px;
+}
+input{
+    width: 650px;
+    height: 40px;
+    border-radius: 5px;
+}
+textarea{
+    width: 650px;
+    height: 200px;
+    border-radius: 5px;
+}
+.ben{
+    width: 650px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: rgb(227, 6, 80); 
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    cursor: pointer;
+}
+.ben:hover{
+    background-color: brown;
+}
+.phone{
+    width: 300px;
+    height: 500px;
+    position: absolute;
+    margin: 60px 0px 0px 1000px;
+    background-color: white;
+    padding: 0px 0px 0px 20px;
+    border-radius: 5px;
+}
+.bibi{
+    padding-top: 10px;
+    cursor: pointer;
+}
+.boon{
+    height: 70px;
+    display: flex;
+    margin: 20px; 
+}
+
+.icon8{
+    display: flex;
+    margin-left: 40px;
+    margin-top: 50px;
+    cursor: pointer;
+}
+.fig1{
+    padding-left: 10px;
+}
